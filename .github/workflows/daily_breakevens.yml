@@ -1,0 +1,60 @@
+name: Breakevens diarios
+
+on:
+  schedule:
+    # 19:17 en Buenos Aires (UTC-3): después del cierre de BYMA, del IPC (16:00) y del REM (~18:00)
+    - cron: "17 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: breakevens
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      # Si un feed cae se usa el caché y queda avisado; con más de 4 días hábiles sin precios, falla.
+      - run: uv run python -m src.pipeline --refresh --max-stale 4
+      - run: uv run pytest
+      # El histórico de BYMA es una ventana móvil de ~2 años: versionar el caché es lo que preserva la serie.
+      - name: Guardar caché y salidas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cache outputs
+          git diff --cached --quiet || git commit -m "Datos y lámina del $(TZ=America/Argentina/Buenos_Aires date +%F)"
+          git push
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lamina
+          path: outputs
+          retention-days: 30
+      # La publicación web se activa con la variable de repositorio PUBLISH_PAGES=true (ver README).
+      - if: vars.PUBLISH_PAGES == 'true'
+        uses: actions/configure-pages@v5
+      - if: vars.PUBLISH_PAGES == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: outputs
+  deploy:
+    needs: build
+    if: vars.PUBLISH_PAGES == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

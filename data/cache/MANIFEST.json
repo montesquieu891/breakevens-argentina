@@ -1,0 +1,38 @@
+{
+  "attempted_at": "2026-12-27T08:44:47+00:00",
+  "feeds": {
+    "prices_fixed": {
+      "ok": true,
+      "new_rows": 6926
+    },
+    "prices_cer": {
+      "ok": true,
+      "new_rows": 7572
+    },
+    "cer": {
+      "ok": true,
+      "new_rows": 4033
+    },
+    "ipc": {
+      "ok": true,
+      "new_rows": 131
+    },
+    "repo": {
+      "ok": true,
+      "new_rows": 2667
+    },
+    "rem": {
+      "ok": true,
+      "new_rows": 976
+    }
+  },
+  "unmapped_tickers": [],
+  "sha256": {
+    "prices_fixed": "48090b9fbbc18121",
+    "prices_cer": "f938800e72338ee2",
+    "cer": "c5362948775a154e",
+    "ipc": "e596c49b68c39e2c",
+    "repo": "900f17b42beb77da",
+    "rem": "3c9482e849c51b91"
+  }
+}

@@ -1,0 +1,561 @@
+{
+  "as_of": "2026-12-24",
+  "data_mode": "cache",
+  "synthetic": false,
+  "sessions_since_as_of": 2,
+  "market": {
+    "settle": "2026-12-28",
+    "cer_known_through": "2027-01-15",
+    "first_unpublished_ipc": "2026-12",
+    "rem_survey": "2026-11",
+    "rem_release": "2026-12-04",
+    "breakeven_6m_monthly_pct": 1.86742,
+    "rem_6m_monthly_pct": 1.75709,
+    "gap_pp": 0.11033,
+    "gap_vol_pp": 0.16989,
+    "z": 0.64943,
+    "z_centered": 0.32772,
+    "slope_pp": 0.13199,
+    "dslope_10d_pp": 0.09087,
+    "verdict": "tasa_fija_barata",
+    "position": 0.0,
+    "fit_rmse_bp": {
+      "nominal": 24.68268,
+      "real": 49.27591,
+      "nominal_median": 33.50815,
+      "real_median": 36.73624
+    }
+  },
+  "probability_ipc_above_breakeven": {
+    "rem_insesgado": {
+      "3m": 0.4992,
+      "6m": 0.42955
+    },
+    "con_sesgo_historico": {
+      "3m": 0.63335,
+      "6m": 0.6185
+    },
+    "n_error_vectors": 118,
+    "effective_n": 64.43572,
+    "calibration_oos": {
+      "rem_insesgado": {
+        "3m": {
+          "n": 22,
+          "brier": 0.20364,
+          "brier_coin": 0.25,
+          "coverage_80": 0.72727,
+          "freq_above": 0.72727,
+          "mean_prob": 0.54518,
+          "rmse_breakeven_pp": 0.51264,
+          "rmse_rem_pp": 0.4399,
+          "bias_breakeven_pp": 0.30038,
+          "bias_rem_pp": 0.2248
+        },
+        "6m": {
+          "n": 19,
+          "brier": 0.21126,
+          "brier_coin": 0.25,
+          "coverage_80": 0.84211,
+          "freq_above": 0.84211,
+          "mean_prob": 0.52725,
+          "rmse_breakeven_pp": 0.56862,
+          "rmse_rem_pp": 0.49774,
+          "bias_breakeven_pp": 0.4023,
+          "bias_rem_pp": 0.36079
+        }
+      },
+      "con_sesgo_historico": {
+        "3m": {
+          "n": 22,
+          "brier": 0.19185,
+          "brier_coin": 0.25,
+          "coverage_80": 0.72727,
+          "freq_above": 0.72727,
+          "mean_prob": 0.59041,
+          "rmse_breakeven_pp": 0.51264,
+          "rmse_rem_pp": 0.4399,
+          "bias_breakeven_pp": 0.30038,
+          "bias_rem_pp": 0.2248
+        },
+        "6m": {
+          "n": 19,
+          "brier": 0.17738,
+          "brier_coin": 0.25,
+          "coverage_80": 0.84211,
+          "freq_above": 0.84211,
+          "mean_prob": 0.59412,
+          "rmse_breakeven_pp": 0.56862,
+          "rmse_rem_pp": 0.49774,
+          "bias_breakeven_pp": 0.4023,
+          "bias_rem_pp": 0.36079
+        }
+      }
+    }
+  },
+  "who_led": {
+    "n": 23,
+    "beta": 0.46511,
+    "t": 5.22428,
+    "r2": 0.54598,
+    "material": 13,
+    "hit_rate": 0.84615,
+    "note": "Lectura ex post; no alimenta señales. El REM es mensual y el mercado cotiza a diario: parte de la ventaja es sólo frecuencia."
+  },
+  "backtest": {
+    "start": "2025-02-26",
+    "end": "2026-12-24",
+    "sessions": 442,
+    "annualization": 242,
+    "risk_free": "Pases a 1 día entre terceros (BCRA var. 150)",
+    "signal": {
+      "z0": 1.5,
+      "w_level": 0.7,
+      "w_slope": 0.3,
+      "step": 0.25,
+      "tuned": false
+    },
+    "metrics": {
+      "tactica": {
+        "bruto": {
+          "total_return": 0.88487,
+          "ann_return": 0.41488,
+          "ann_vol": 0.10161,
+          "sharpe": 0.48243,
+          "max_drawdown": -0.06018,
+          "max_drawdown_excess": -0.14808,
+          "hit_rate_daily": 0.52262,
+          "alpha_total_pp": 2.5757,
+          "alpha_sharpe": 1.07885,
+          "alpha_sharpe_ci90": [
+            -0.41432,
+            2.22268
+          ],
+          "hit_rate_weekly": 0.53488,
+          "active_weeks": 86
+        },
+        "neto_5pb": {
+          "total_return": 0.85157,
+          "ann_return": 0.40114,
+          "ann_vol": 0.10162,
+          "sharpe": 0.38768,
+          "max_drawdown": -0.06079,
+          "max_drawdown_excess": -0.15109,
+          "hit_rate_daily": 0.51584,
+          "alpha_total_pp": 1.71999,
+          "alpha_sharpe": 0.7168,
+          "alpha_sharpe_ci90": [
+            -0.84975,
+            1.8972
+          ],
+          "hit_rate_weekly": 0.47126,
+          "active_weeks": 87
+        },
+        "neto_10pb": {
+          "total_return": 0.81885,
+          "ann_return": 0.38753,
+          "ann_vol": 0.10164,
+          "sharpe": 0.29289,
+          "max_drawdown": -0.06227,
+          "max_drawdown_excess": -0.15409,
+          "hit_rate_daily": 0.50905,
+          "alpha_total_pp": 0.86429,
+          "alpha_sharpe": 0.35585,
+          "alpha_sharpe_ci90": [
+            -1.27617,
+            1.57284
+          ],
+          "hit_rate_weekly": 0.45455,
+          "active_weeks": 88
+        },
+        "carry_acumulado": 0.81205,
+        "precio_acumulado": 0.04019,
+        "rotacion_anual": 18.9692
+      },
+      "pasiva_fija": {
+        "bruto": {
+          "total_return": 0.7625,
+          "ann_return": 0.36382,
+          "ann_vol": 0.10465,
+          "sharpe": 0.12495,
+          "max_drawdown": -0.07039,
+          "max_drawdown_excess": -0.16499,
+          "hit_rate_daily": 0.50452
+        },
+        "neto_5pb": {
+          "total_return": 0.74718,
+          "ann_return": 0.35732,
+          "ann_vol": 0.10473,
+          "sharpe": 0.07989,
+          "max_drawdown": -0.07101,
+          "max_drawdown_excess": -0.16583,
+          "hit_rate_daily": 0.50452
+        },
+        "neto_10pb": {
+          "total_return": 0.73199,
+          "ann_return": 0.35085,
+          "ann_vol": 0.1048,
+          "sharpe": 0.03488,
+          "max_drawdown": -0.07164,
+          "max_drawdown_excess": -0.16666,
+          "hit_rate_daily": 0.49774
+        },
+        "carry_acumulado": 0.72973,
+        "precio_acumulado": 0.01894,
+        "rotacion_anual": 9.00972
+      },
+      "pasiva_cer": {
+        "bruto": {
+          "total_return": 0.91373,
+          "ann_return": 0.4267,
+          "ann_vol": 0.10075,
+          "sharpe": 0.56531,
+          "max_drawdown": -0.07031,
+          "max_drawdown_excess": -0.14748,
+          "hit_rate_daily": 0.54299
+        },
+        "neto_5pb": {
+          "total_return": 0.89503,
+          "ann_return": 0.41905,
+          "ann_vol": 0.10077,
+          "sharpe": 0.51286,
+          "max_drawdown": -0.0704,
+          "max_drawdown_excess": -0.14988,
+          "hit_rate_daily": 0.52941
+        },
+        "neto_10pb": {
+          "total_return": 0.8765,
+          "ann_return": 0.41144,
+          "ann_vol": 0.10081,
+          "sharpe": 0.46037,
+          "max_drawdown": -0.07049,
+          "max_drawdown_excess": -0.15227,
+          "hit_rate_daily": 0.52489
+        },
+        "carry_acumulado": 0.84761,
+        "precio_acumulado": 0.03579,
+        "rotacion_anual": 10.20586
+      },
+      "neutral_50_50": {
+        "bruto": {
+          "total_return": 0.8377,
+          "ann_return": 0.39538,
+          "ann_vol": 0.09939,
+          "sharpe": 0.35254,
+          "max_drawdown": -0.06429,
+          "max_drawdown_excess": -0.15076,
+          "hit_rate_daily": 0.5181
+        },
+        "neto_5pb": {
+          "total_return": 0.82071,
+          "ann_return": 0.38831,
+          "ann_vol": 0.09944,
+          "sharpe": 0.30215,
+          "max_drawdown": -0.06436,
+          "max_drawdown_excess": -0.15261,
+          "hit_rate_daily": 0.51357
+        },
+        "neto_10pb": {
+          "total_return": 0.80388,
+          "ann_return": 0.38126,
+          "ann_vol": 0.0995,
+          "sharpe": 0.25178,
+          "max_drawdown": -0.06442,
+          "max_drawdown_excess": -0.15445,
+          "hit_rate_daily": 0.51357
+        },
+        "carry_acumulado": 0.78779,
+        "precio_acumulado": 0.02792,
+        "rotacion_anual": 9.62142
+      },
+      "spread_cer_menos_fija": {
+        "sharpe": 0.86091,
+        "total_pp": 8.17902,
+        "max_drawdown": -0.05927
+      }
+    },
+    "lag_sensitivity": {
+      "1": {
+        "sharpe_bruto": 0.52193,
+        "alpha_sharpe_bruto": 1.08378,
+        "alpha_total_pp_bruto": 2.5757,
+        "total_return_bruto": 0.88545,
+        "sharpe_neto_5pb": 0.42924,
+        "alpha_sharpe_neto_5pb": 0.72007,
+        "alpha_total_pp_neto_5pb": 1.71999,
+        "total_return_neto_5pb": 0.85307,
+        "sharpe_neto_10pb": 0.3365,
+        "alpha_sharpe_neto_10pb": 0.35747,
+        "alpha_total_pp_neto_10pb": 0.86429,
+        "total_return_neto_10pb": 0.82123
+      },
+      "2": {
+        "sharpe_bruto": 0.48789,
+        "alpha_sharpe_bruto": 1.06068,
+        "alpha_total_pp_bruto": 2.27785,
+        "total_return_bruto": 0.87174,
+        "sharpe_neto_5pb": 0.39455,
+        "alpha_sharpe_neto_5pb": 0.65611,
+        "alpha_total_pp_neto_5pb": 1.42149,
+        "total_return_neto_5pb": 0.83962,
+        "sharpe_neto_10pb": 0.30085,
+        "alpha_sharpe_neto_10pb": 0.25637,
+        "alpha_total_pp_neto_10pb": 0.56513,
+        "total_return_neto_10pb": 0.80805
+      },
+      "3": {
+        "sharpe_bruto": 0.4747,
+        "alpha_sharpe_bruto": 0.74196,
+        "alpha_total_pp_bruto": 1.46568,
+        "total_return_bruto": 0.86653,
+        "sharpe_neto_5pb": 0.38073,
+        "alpha_sharpe_neto_5pb": 0.30487,
+        "alpha_total_pp_neto_5pb": 0.61475,
+        "total_return_neto_5pb": 0.83457,
+        "sharpe_neto_10pb": 0.28663,
+        "alpha_sharpe_neto_10pb": -0.11374,
+        "alpha_total_pp_neto_10pb": -0.23618,
+        "total_return_neto_10pb": 0.80314
+      },
+      "5": {
+        "sharpe_bruto": 0.4836,
+        "alpha_sharpe_bruto": 0.49399,
+        "alpha_total_pp_bruto": 0.85875,
+        "total_return_bruto": 0.86727,
+        "sharpe_neto_5pb": 0.38642,
+        "alpha_sharpe_neto_5pb": 0.01079,
+        "alpha_total_pp_neto_5pb": 0.01885,
+        "total_return_neto_5pb": 0.83508,
+        "sharpe_neto_10pb": 0.28968,
+        "alpha_sharpe_neto_10pb": -0.46169,
+        "alpha_total_pp_neto_10pb": -0.82106,
+        "total_return_neto_10pb": 0.80343
+      }
+    },
+    "parameter_sensitivity": [
+      {
+        "z0": 1.0,
+        "w_slope": 0.0,
+        "sharpe": 0.31735,
+        "alpha_sharpe": 0.10076,
+        "alpha_pp": 0.35652,
+        "z": null
+      },
+      {
+        "z0": 1.0,
+        "w_slope": 0.3,
+        "sharpe": 0.35752,
+        "alpha_sharpe": 0.43501,
+        "alpha_pp": 1.21652,
+        "z": null
+      },
+      {
+        "z0": 1.0,
+        "w_slope": 0.6,
+        "sharpe": 0.38629,
+        "alpha_sharpe": 0.65975,
+        "alpha_pp": 1.86443,
+        "z": null
+      },
+      {
+        "z0": 1.5,
+        "w_slope": 0.0,
+        "sharpe": 0.33694,
+        "alpha_sharpe": 0.26168,
+        "alpha_pp": 0.74757,
+        "z": null
+      },
+      {
+        "z0": 1.5,
+        "w_slope": 0.3,
+        "sharpe": 0.38768,
+        "alpha_sharpe": 0.7168,
+        "alpha_pp": 1.71999,
+        "z": null
+      },
+      {
+        "z0": 1.5,
+        "w_slope": 0.6,
+        "sharpe": 0.39627,
+        "alpha_sharpe": 0.81038,
+        "alpha_pp": 1.99502,
+        "z": null
+      },
+      {
+        "z0": 2.0,
+        "w_slope": 0.0,
+        "sharpe": 0.35325,
+        "alpha_sharpe": 0.45828,
+        "alpha_pp": 1.05675,
+        "z": null
+      },
+      {
+        "z0": 2.0,
+        "w_slope": 0.3,
+        "sharpe": 0.38914,
+        "alpha_sharpe": 0.82507,
+        "alpha_pp": 1.75917,
+        "z": null
+      },
+      {
+        "z0": 2.0,
+        "w_slope": 0.6,
+        "sharpe": 0.42594,
+        "alpha_sharpe": 1.1099,
+        "alpha_pp": 2.50214,
+        "z": null
+      },
+      {
+        "z0": 1.5,
+        "w_slope": 0.3,
+        "sharpe": 0.32023,
+        "alpha_sharpe": 0.20515,
+        "alpha_pp": 0.51931,
+        "z": "z_centered"
+      }
+    ],
+    "quadrants": [
+      {
+        "level": "alta",
+        "slope": "empinada",
+        "days": 130,
+        "mean_bp": -1.72886,
+        "hit": 0.52308,
+        "t_hac": -0.13477
+      },
+      {
+        "level": "alta",
+        "slope": "aplanada",
+        "days": 120,
+        "mean_bp": 7.36596,
+        "hit": 0.50833,
+        "t_hac": 0.50126
+      },
+      {
+        "level": "baja",
+        "slope": "empinada",
+        "days": 160,
+        "mean_bp": 19.90008,
+        "hit": 0.68125,
+        "t_hac": 2.58529
+      },
+      {
+        "level": "baja",
+        "slope": "aplanada",
+        "days": 27,
+        "mean_bp": 2.13107,
+        "hit": 0.59259,
+        "t_hac": 0.19901
+      }
+    ],
+    "stress": {
+      "pasiva_fija": {
+        "peor_semana": -0.05697,
+        "fecha": "2025-09-19"
+      },
+      "pasiva_cer": {
+        "peor_semana": -0.06951,
+        "fecha": "2025-09-19"
+      }
+    },
+    "duration": {
+      "max_abs_mismatch_years": 0.0,
+      "target_median": 0.4
+    }
+  },
+  "robustness": {
+    "spline": {
+      "last_gap": 0.09728,
+      "last_z": 0.50985,
+      "be": 1.85437,
+      "rmse_nominal_bp": 14.5103,
+      "rmse_real_bp": 19.28566,
+      "corr_gap_vs_ns": 0.98047
+    },
+    "prueba_de_fuga": {
+      "correcto": {
+        "sharpe": 0.35779,
+        "alpha_sharpe": 0.66639,
+        "alpha_total_pp": 1.56409,
+        "total_return": 0.80937
+      },
+      "mes_de_referencia": {
+        "sharpe": 0.76069,
+        "alpha_sharpe": 1.97484,
+        "alpha_total_pp": 7.20722,
+        "total_return": 0.96074
+      },
+      "hasta": "2026-11-30",
+      "alpha_fantasma_pp": 5.64313
+    }
+  },
+  "risks": {
+    "cambio_de_regimen": "Cambio de régimen fiscal, monetario o cambiario: la relación breakeven-REM se estimó en menos de dos años y un solo ciclo. La volatilidad que normaliza el z-score puede quedar vieja en días.",
+    "intervencion_primaria": "Compresión abrupta por licitaciones, canjes o compras oficiales en una sola curva: mueve el breakeven sin que cambie la inflación esperada, y la señal lo lee como oportunidad.",
+    "reinversion": "Reinversión en tramos muy cortos: con duración de 0,4 años las canastas rotan todo el año y la tasa de renovación pesa tanto como el acierto de la señal.",
+    "rezago_cer": "Rezago del CER (10 días hábiles más la publicación del IPC, unos 45-60 días): si la inflación acelera de golpe, el bono CER cobra tarde; si se desinfla, sigue cobrando la inflación vieja.",
+    "prima_y_liquidez": "El breakeven no es inflación esperada pura: incluye prima por riesgo inflacionario y liquidez relativa."
+  },
+  "assumptions": [
+    "Precios: último operado del día en BYMA (plazo 24hs), no punta ni precio de cierre ajustado. Costos por punta: 5 y 10 pb.",
+    "IPC (16:00) y REM (~18:00) se consideran operables recién en la rueda siguiente a su publicación oficial.",
+    "Las tenencias 'pasivas' son canastas de duración constante (0,40 años): los papeles vencen y un buy-and-hold literal no existe.",
+    "Duración neutral = igual duración modificada en ambas patas, real en CER y nominal en tasa fija.",
+    "Más allá del 7.º mes el REM no publica mediana mensual: se reparte el remanente de la variación a 12 meses.",
+    "Duales, TAMAR, dólar linked y bonos con opción (TY30P) quedan fuera de ambas curvas."
+  ],
+  "provenance": {
+    "sources": {
+      "precios": "BYMA Open Data, cierre diario 24hs (ventana móvil de ~2 años; el caché acumula)",
+      "cer_ipc_pases": "API BCRA v4.0 (variables 30, 27 y 150)",
+      "rem": "BCRA, base histórica completa (xlsx)",
+      "condiciones_de_emision": "Secretaría de Finanzas, planillas de colocaciones 2024-2026 y licitación dic-2026",
+      "fechas_ipc": "INDEC, calendarios de difusión en PDF",
+      "fechas_rem": "BCRA, fecha impresa en cada informe",
+      "feriados": "BYMA (ruedas sin operaciones) y argentinadatos.com"
+    },
+    "status": {
+      "attempted_at": "2026-12-27T08:44:47+00:00",
+      "feeds": {
+        "prices_fixed": {
+          "ok": true,
+          "new_rows": 6926
+        },
+        "prices_cer": {
+          "ok": true,
+          "new_rows": 7572
+        },
+        "cer": {
+          "ok": true,
+          "new_rows": 4033
+        },
+        "ipc": {
+          "ok": true,
+          "new_rows": 131
+        },
+        "repo": {
+          "ok": true,
+          "new_rows": 2667
+        },
+        "rem": {
+          "ok": true,
+          "new_rows": 976
+        }
+      },
+      "unmapped_tickers": [],
+      "sha256": {
+        "prices_fixed": "48090b9fbbc18121",
+        "prices_cer": "f938800e72338ee2",
+        "cer": "c5362948775a154e",
+        "ipc": "e596c49b68c39e2c",
+        "repo": "900f17b42beb77da",
+        "rem": "3c9482e849c51b91"
+      },
+      "discarded_nonpositive_prices": 10
+    }
+  },
+  "layout_audit": {
+    "texts": 146,
+    "min_font_pt": 8.6,
+    "issues": []
+  }
+}
