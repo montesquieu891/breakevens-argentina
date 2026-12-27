@@ -12951,7 +12951,7 @@ z
    </g>
    <g id="text_110">
     <!-- Le gana a 50/50 en 47% de 87 semanas. Carry de 81%. -->
-    <g style="fill: #b4c0c8" transform="translate(681.408 1120.69665) scale(0.096 -0.096)">
+    <g style="fill: #b4c0c8" transform="translate(681.408 1121.3829) scale(0.096 -0.096)">
      <defs>
       <path id="Inter-Regular-4c" d="M 563 0 
 L 3313 0 
@@ -13025,7 +13025,7 @@ z
    </g>
    <g id="text_111">
     <!-- Rezago de ejecución -->
-    <g style="fill: #f1f5f7" transform="translate(681.408 1140.773781) scale(0.098 -0.098)">
+    <g style="fill: #f1f5f7" transform="translate(681.408 1141.235031) scale(0.098 -0.098)">
      <defs>
       <path id="Inter-Bold-52" d="M 422 0 
 L 1375 0 
@@ -13110,7 +13110,7 @@ z
    </g>
    <g id="text_112">
     <!-- Alfa neto 5 pb: T+1 +1,7, T+2 +1,4, T+3 +0,6, T+5 +0,0 pp. -->
-    <g style="fill: #b4c0c8" transform="translate(681.408 1154.80215) scale(0.096 -0.096)">
+    <g style="fill: #b4c0c8" transform="translate(681.408 1155.8709) scale(0.096 -0.096)">
      <use xlink:href="#Inter-Regular-41"/>
      <use xlink:href="#Inter-Regular-6c" transform="translate(68.994141 0)"/>
      <use xlink:href="#Inter-Regular-66" transform="translate(93.212891 0)"/>
@@ -13173,7 +13173,7 @@ z
    </g>
    <g id="text_113">
     <!-- Prueba de fuga -->
-    <g style="fill: #f1f5f7" transform="translate(681.408 1174.708594) scale(0.098 -0.098)">
+    <g style="fill: #f1f5f7" transform="translate(681.408 1174.944844) scale(0.098 -0.098)">
      <defs>
       <path id="Inter-Bold-50" d="M 422 0 
 L 1375 0 
@@ -13211,7 +13211,7 @@ z
    </g>
    <g id="text_114">
     <!-- Fechar IPC y REM por su mes de referencia inflaría el alfa de -->
-    <g style="fill: #b4c0c8" transform="translate(681.408 1188.72765) scale(0.096 -0.096)">
+    <g style="fill: #b4c0c8" transform="translate(681.408 1189.6389) scale(0.096 -0.096)">
      <defs>
       <path id="Inter-Regular-46" d="M 563 0 
 L 1156 0 
@@ -13290,7 +13290,7 @@ z
      <use xlink:href="#Inter-Regular-65" transform="translate(2808.398438 0)"/>
     </g>
     <!-- +1,6 a +7,2 pp (hasta nov-26). Acá rige el día de publicación. -->
-    <g style="fill: #b4c0c8" transform="translate(681.408 1200.729675) scale(0.096 -0.096)">
+    <g style="fill: #b4c0c8" transform="translate(681.408 1201.640925) scale(0.096 -0.096)">
      <use xlink:href="#Inter-Regular-2b"/>
      <use xlink:href="#Inter-Regular-31" transform="translate(66.162109 0)"/>
      <use xlink:href="#Inter-Regular-2c" transform="translate(106.835938 0)"/>
@@ -13801,7 +13801,7 @@ z
   </g>
   <g id="text_118">
    <!-- La curva implica 1,87% mensual promedio para los próximos seis IPC contra 1,76% del REM: +0,11 pp, 0,6 desvíos del diferencial histórico. La -->
-   <g style="fill: #b4c0c8" transform="translate(55.44 120.922294) scale(0.13 -0.13)">
+   <g style="fill: #b4c0c8" transform="translate(55.44 122.884744) scale(0.13 -0.13)">
     <use xlink:href="#Inter-Regular-4c"/>
     <use xlink:href="#Inter-Regular-61" transform="translate(56.542969 0)"/>
     <use xlink:href="#Inter-Regular-20" transform="translate(112.695312 0)"/>
@@ -13944,7 +13944,7 @@ z
     <use xlink:href="#Inter-Regular-61" transform="translate(6624.755859 0)"/>
    </g>
    <!-- regla sistemática queda en mitad CER y mitad tasa fija. -->
-   <g style="fill: #b4c0c8" transform="translate(55.44 137.438387) scale(0.13 -0.13)">
+   <g style="fill: #b4c0c8" transform="translate(55.44 139.400837) scale(0.13 -0.13)">
     <use xlink:href="#Inter-Regular-72"/>
     <use xlink:href="#Inter-Regular-65" transform="translate(37.646484 0)"/>
     <use xlink:href="#Inter-Regular-67" transform="translate(95.947266 0)"/>
@@ -14004,7 +14004,7 @@ z
   </g>
   <g id="text_119">
    <!-- 1,87% -->
-   <g style="fill: #f1f5f7" transform="translate(55.44 190.332319) scale(0.25 -0.25)">
+   <g style="fill: #f1f5f7" transform="translate(55.44 191.546419) scale(0.25 -0.25)">
     <defs>
      <path id="Inter-Bold-37" d="M 553 0 
 L 1544 0 
@@ -14027,7 +14027,7 @@ z
   </g>
   <g id="text_120">
    <!-- Breakeven mensual, -->
-   <g style="fill: #8b99a3" transform="translate(55.44 209.5026) scale(0.098 -0.098)">
+   <g style="fill: #8b99a3" transform="translate(55.44 210.7167) scale(0.098 -0.098)">
     <defs>
      <path id="Inter-Regular-6b" d="M 494 0 
 L 1056 0 
@@ -14066,7 +14066,7 @@ z
     <use xlink:href="#Inter-Regular-2c" transform="translate(929.6875 0)"/>
    </g>
    <!-- promedio de 6 IPC -->
-   <g style="fill: #8b99a3" transform="translate(55.44 221.075328) scale(0.098 -0.098)">
+   <g style="fill: #8b99a3" transform="translate(55.44 222.289428) scale(0.098 -0.098)">
     <use xlink:href="#Inter-Regular-70"/>
     <use xlink:href="#Inter-Regular-72" transform="translate(61.230469 0)"/>
     <use xlink:href="#Inter-Regular-6f" transform="translate(98.876953 0)"/>
@@ -14088,7 +14088,7 @@ z
   </g>
   <g id="text_121">
    <!-- 1,76% -->
-   <g style="fill: #9fb0bb" transform="translate(223.272 190.332319) scale(0.25 -0.25)">
+   <g style="fill: #9fb0bb" transform="translate(223.272 191.546419) scale(0.25 -0.25)">
     <use xlink:href="#Inter-Bold-31"/>
     <use xlink:href="#Inter-Bold-2c" transform="translate(43.115234 0)"/>
     <use xlink:href="#Inter-Bold-37" transform="translate(76.513672 0)"/>
@@ -14098,7 +14098,7 @@ z
   </g>
   <g id="text_122">
    <!-- REM mensual, -->
-   <g style="fill: #8b99a3" transform="translate(223.272 209.5026) scale(0.098 -0.098)">
+   <g style="fill: #8b99a3" transform="translate(223.272 210.7167) scale(0.098 -0.098)">
     <use xlink:href="#Inter-Regular-52"/>
     <use xlink:href="#Inter-Regular-45" transform="translate(64.355469 0)"/>
     <use xlink:href="#Inter-Regular-4d" transform="translate(124.462891 0)"/>
@@ -14113,7 +14113,7 @@ z
     <use xlink:href="#Inter-Regular-2c" transform="translate(640.185547 0)"/>
    </g>
    <!-- mismos meses -->
-   <g style="fill: #8b99a3" transform="translate(223.272 220.770762) scale(0.098 -0.098)">
+   <g style="fill: #8b99a3" transform="translate(223.272 221.984862) scale(0.098 -0.098)">
     <use xlink:href="#Inter-Regular-6d"/>
     <use xlink:href="#Inter-Regular-69" transform="translate(87.597656 0)"/>
     <use xlink:href="#Inter-Regular-73" transform="translate(111.816406 0)"/>
@@ -14130,7 +14130,7 @@ z
   </g>
   <g id="text_123">
    <!-- +0,65 -->
-   <g style="fill: #ff8d7d" transform="translate(372.96 190.3206) scale(0.25 -0.25)">
+   <g style="fill: #ff8d7d" transform="translate(372.96 191.5347) scale(0.25 -0.25)">
     <use xlink:href="#Inter-Bold-2b"/>
     <use xlink:href="#Inter-Bold-30" transform="translate(67.871094 0)"/>
     <use xlink:href="#Inter-Bold-2c" transform="translate(135.302734 0)"/>
@@ -14140,7 +14140,7 @@ z
   </g>
   <g id="text_124">
    <!-- Desvío contra el REM, -->
-   <g style="fill: #8b99a3" transform="translate(372.96 209.547006) scale(0.098 -0.098)">
+   <g style="fill: #8b99a3" transform="translate(372.96 210.761106) scale(0.098 -0.098)">
     <use xlink:href="#Inter-Regular-44"/>
     <use xlink:href="#Inter-Regular-65" transform="translate(72.167969 0)"/>
     <use xlink:href="#Inter-Regular-73" transform="translate(130.46875 0)"/>
@@ -14164,7 +14164,7 @@ z
     <use xlink:href="#Inter-Regular-2c" transform="translate(1008.007812 0)"/>
    </g>
    <!-- en desvíos estándar -->
-   <g style="fill: #8b99a3" transform="translate(372.96 220.815169) scale(0.098 -0.098)">
+   <g style="fill: #8b99a3" transform="translate(372.96 222.029269) scale(0.098 -0.098)">
     <use xlink:href="#Inter-Regular-65"/>
     <use xlink:href="#Inter-Regular-6e" transform="translate(58.300781 0)"/>
     <use xlink:href="#Inter-Regular-20" transform="translate(117.382812 0)"/>
@@ -14188,7 +14188,7 @@ z
   </g>
   <g id="text_125">
    <!-- 50–63% -->
-   <g style="fill: #f1f5f7" transform="translate(554.4 190.3206) scale(0.25 -0.25)">
+   <g style="fill: #f1f5f7" transform="translate(554.4 191.5347) scale(0.25 -0.25)">
     <defs>
      <path id="Inter-Bold-2013" d="M 3200 2291 
 L 0 2291 
@@ -14208,7 +14208,7 @@ z
   </g>
   <g id="text_126">
    <!-- Probabilidad de que el IPC -->
-   <g style="fill: #8b99a3" transform="translate(554.4 209.736881) scale(0.098 -0.098)">
+   <g style="fill: #8b99a3" transform="translate(554.4 210.950981) scale(0.098 -0.098)">
     <use xlink:href="#Inter-Regular-50"/>
     <use xlink:href="#Inter-Regular-72" transform="translate(63.867188 0)"/>
     <use xlink:href="#Inter-Regular-6f" transform="translate(101.513672 0)"/>
@@ -14237,7 +14237,7 @@ z
     <use xlink:href="#Inter-Regular-43" transform="translate(1175.292969 0)"/>
    </g>
    <!-- supere al breakeven, 3 meses -->
-   <g style="fill: #8b99a3" transform="translate(554.4 221.130453) scale(0.098 -0.098)">
+   <g style="fill: #8b99a3" transform="translate(554.4 222.344553) scale(0.098 -0.098)">
     <use xlink:href="#Inter-Regular-73"/>
     <use xlink:href="#Inter-Regular-75" transform="translate(52.783203 0)"/>
     <use xlink:href="#Inter-Regular-70" transform="translate(111.914062 0)"/>
@@ -14270,7 +14270,7 @@ z
   </g>
   <g id="text_127">
    <!-- 43–62% -->
-   <g style="fill: #f1f5f7" transform="translate(781.2 190.3206) scale(0.25 -0.25)">
+   <g style="fill: #f1f5f7" transform="translate(781.2 191.5347) scale(0.25 -0.25)">
     <defs>
      <path id="Inter-Bold-34" d="M 316 828 
 L 2544 828 
@@ -14304,7 +14304,7 @@ z
   </g>
   <g id="text_128">
    <!-- Misma probabilidad, -->
-   <g style="fill: #8b99a3" transform="translate(781.2 209.736881) scale(0.098 -0.098)">
+   <g style="fill: #8b99a3" transform="translate(781.2 210.950981) scale(0.098 -0.098)">
     <use xlink:href="#Inter-Regular-4d"/>
     <use xlink:href="#Inter-Regular-69" transform="translate(90.332031 0)"/>
     <use xlink:href="#Inter-Regular-73" transform="translate(114.550781 0)"/>
@@ -14326,7 +14326,7 @@ z
     <use xlink:href="#Inter-Regular-2c" transform="translate(927.929688 0)"/>
    </g>
    <!-- a 6 meses -->
-   <g style="fill: #8b99a3" transform="translate(781.2 221.005044) scale(0.098 -0.098)">
+   <g style="fill: #8b99a3" transform="translate(781.2 222.219144) scale(0.098 -0.098)">
     <use xlink:href="#Inter-Regular-61"/>
     <use xlink:href="#Inter-Regular-20" transform="translate(56.152344 0)"/>
     <use xlink:href="#Inter-Regular-36" transform="translate(84.277344 0)"/>
@@ -15731,7 +15731,7 @@ z
   </g>
   <g id="text_145">
    <!-- Método. LECAP y BONCAP: pago final con la TEM oficial en base 30/360. CER: coeficiente diario del BCRA con fijado 10 días hábiles antes del pago. Curvas Nelson-Siegel robustas; el tramo real se ajusta sólo sobre -->
-   <g style="fill: #8b99a3" transform="translate(55.44 1358.489156) scale(0.086 -0.086)">
+   <g style="fill: #8b99a3" transform="translate(55.44 1358.451581) scale(0.086 -0.086)">
     <defs>
      <path id="Inter-Regular-e9" d="M 1963 -75 
 C 2678 -75 3200 284 3363 813 
@@ -15983,7 +15983,7 @@ z
     <use xlink:href="#Inter-Regular-65" transform="translate(10075.146484 0)"/>
    </g>
    <!-- inflación aún no publicada, y el breakeven mensual surge de Fisher compuesto. Error típico de ajuste: 34 pb en tasa fija y 37 pb en CER, sobre precio. Abanico: bootstrap de 118 encuestas REM; el rango de probabilidades va -->
-   <g style="fill: #8b99a3" transform="translate(55.44 1369.515969) scale(0.086 -0.086)">
+   <g style="fill: #8b99a3" transform="translate(55.44 1369.478394) scale(0.086 -0.086)">
     <use xlink:href="#Inter-Regular-69"/>
     <use xlink:href="#Inter-Regular-6e" transform="translate(24.21875 0)"/>
     <use xlink:href="#Inter-Regular-66" transform="translate(83.300781 0)"/>
@@ -16207,7 +16207,7 @@ z
     <use xlink:href="#Inter-Regular-61" transform="translate(10490.234375 0)"/>
    </g>
    <!-- del REM insesgado al REM con su sesgo histórico. Fuera de muestra, la banda 80% cubrió 73% de los casos a 3 meses (22 observaciones solapadas). El breakeven incluye prima de riesgo y de liquidez. Backtest del 26 feb -->
-   <g style="fill: #8b99a3" transform="translate(55.44 1380.666944) scale(0.086 -0.086)">
+   <g style="fill: #8b99a3" transform="translate(55.44 1380.629369) scale(0.086 -0.086)">
     <use xlink:href="#Inter-Regular-64"/>
     <use xlink:href="#Inter-Regular-65" transform="translate(61.230469 0)"/>
     <use xlink:href="#Inter-Regular-6c" transform="translate(119.53125 0)"/>
@@ -16425,7 +16425,7 @@ z
     <use xlink:href="#Inter-Regular-62" transform="translate(10443.212891 0)"/>
    </g>
    <!-- 2025 al 24 dic 2026, ejecución T+1, costos por punta, Sharpe sobre pases a 1 día; las tenencias pasivas son canastas de duración constante netas de 5 pb. Parámetros fijados a priori. -->
-   <g style="fill: #8b99a3" transform="translate(55.44 1391.693756) scale(0.086 -0.086)">
+   <g style="fill: #8b99a3" transform="translate(55.44 1391.656181) scale(0.086 -0.086)">
     <use xlink:href="#Inter-Regular-32"/>
     <use xlink:href="#Inter-Regular-30" transform="translate(60.986328 0)"/>
     <use xlink:href="#Inter-Regular-32" transform="translate(124.072266 0)"/>
@@ -16612,7 +16612,7 @@ z
   </g>
   <g id="text_146">
    <!-- Fuentes: BYMA Open Data (último operado 24hs), BCRA (CER, IPC, pases, REM), INDEC (calendario de difusión), Secretaría de Finanzas (condiciones de emisión). Material informativo; no es una recomendación de -->
-   <g style="fill: #8b99a3" transform="translate(55.44 1406.829094) scale(0.086 -0.086)">
+   <g style="fill: #8b99a3" transform="translate(55.44 1410.380269) scale(0.086 -0.086)">
     <defs>
      <path id="Inter-Regular-59" d="M 1875 0 
 L 2469 0 
@@ -16836,7 +16836,7 @@ z
     <use xlink:href="#Inter-Regular-65" transform="translate(10030.419922 0)"/>
    </g>
    <!-- inversión. -->
-   <g style="fill: #8b99a3" transform="translate(55.44 1417.343131) scale(0.086 -0.086)">
+   <g style="fill: #8b99a3" transform="translate(55.44 1420.894306) scale(0.086 -0.086)">
     <use xlink:href="#Inter-Regular-69"/>
     <use xlink:href="#Inter-Regular-6e" transform="translate(24.21875 0)"/>
     <use xlink:href="#Inter-Regular-76" transform="translate(83.300781 0)"/>

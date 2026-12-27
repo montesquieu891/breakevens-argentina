@@ -1,29 +1,29 @@
 {
-  "attempted_at": "2026-12-27T08:44:47+00:00",
+  "attempted_at": "2026-12-27T09:12:39+00:00",
   "feeds": {
     "prices_fixed": {
       "ok": true,
-      "new_rows": 6926
+      "new_rows": 0
     },
     "prices_cer": {
       "ok": true,
-      "new_rows": 7572
+      "new_rows": 0
     },
     "cer": {
       "ok": true,
-      "new_rows": 4033
+      "new_rows": 0
     },
     "ipc": {
       "ok": true,
-      "new_rows": 131
+      "new_rows": 0
     },
     "repo": {
       "ok": true,
-      "new_rows": 2667
+      "new_rows": 0
     },
     "rem": {
       "ok": true,
-      "new_rows": 976
+      "new_rows": 0
     }
   },
   "unmapped_tickers": [],
