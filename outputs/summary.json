@@ -2,7 +2,7 @@
   "as_of": "2026-12-28",
   "data_mode": "live",
   "synthetic": false,
-  "sessions_since_as_of": 1,
+  "sessions_since_as_of": 2,
   "market": {
     "settle": "2026-12-29",
     "cer_known_through": "2027-01-15",
@@ -514,15 +514,15 @@
       "feriados": "BYMA (ruedas sin operaciones) y argentinadatos.com"
     },
     "status": {
-      "attempted_at": "2026-12-29T04:14:44+00:00",
+      "attempted_at": "2026-12-30T02:46:47+00:00",
       "feeds": {
         "prices_fixed": {
           "ok": true,
-          "new_rows": 10
+          "new_rows": 9
         },
         "prices_cer": {
           "ok": true,
-          "new_rows": 14
+          "new_rows": 0
         },
         "cer": {
           "ok": true,
@@ -543,11 +543,11 @@
       },
       "unmapped_tickers": [],
       "sha256": {
-        "prices_fixed": "85dee126b85bbe82",
+        "prices_fixed": "5fd097eddd64fb8b",
         "prices_cer": "1baa16a94c6e941c",
         "cer": "c5362948775a154e",
         "ipc": "e596c49b68c39e2c",
-        "repo": "957cc1489e7be86d",
+        "repo": "d6ac060f9dacf2c5",
         "rem": "3c9482e849c51b91"
       },
       "discarded_nonpositive_prices": 10
