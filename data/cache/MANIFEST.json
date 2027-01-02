@@ -1,13 +1,13 @@
 {
-  "attempted_at": "2027-01-01T02:50:22+00:00",
+  "attempted_at": "2027-01-02T02:44:15+00:00",
   "feeds": {
     "prices_fixed": {
-      "ok": false,
-      "error": "https://open.bymadata.com.ar/vanoms-be-core/rest/api/bymadata/free/chart/historical-series/history: HTTP Error 503: Service Temporarily Unavailable"
+      "ok": true,
+      "new_rows": 4
     },
     "prices_cer": {
       "ok": true,
-      "new_rows": 14
+      "new_rows": 0
     },
     "cer": {
       "ok": true,
@@ -28,7 +28,7 @@
   },
   "unmapped_tickers": [],
   "sha256": {
-    "prices_fixed": "5075465786a9c4b7",
+    "prices_fixed": "cf0333b3d4acf092",
     "prices_cer": "54eec9fa49cbf555",
     "cer": "c5362948775a154e",
     "ipc": "e596c49b68c39e2c",
